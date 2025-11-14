@@ -37,6 +37,10 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
         modifier = modifier
     )
     Text(
+        text = "Hello  sanika1 12.11$name!",
+        modifier = modifier
+    )
+    Text(
         text = "Hello Apurva 12:36$name!",
         modifier = modifier
     )
