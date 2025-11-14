@@ -33,11 +33,16 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
-        text = "Hello Apurva $name!",
+        text = "Hello Apurva and this is also  $name!",
+
         modifier = modifier
     )
     Text(
         text = "Hello  sanika1 12.11$name!",
+        modifier = modifier
+    )
+    Text(
+        text = "Hello Apurva 12:36$name!",
         modifier = modifier
     )
 }

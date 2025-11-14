@@ -1,5 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+<<<<<<< HEAD
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK" />
+=======
 <<<<<<< Updated upstream
   <component name="DeviceStreaming">
     <option name="deviceSelectionList">
@@ -984,4 +987,5 @@
   <component name="ExternalStorageConfigurationManager" enabled="true" />
   <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK" />
 >>>>>>> Stashed changes
+>>>>>>> 17cc46a814b12fb6f942f0a48b6a7f5a6f9e2e28
 </project>
