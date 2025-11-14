@@ -4,7 +4,6 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.camera.camera2.pipe.core.Log
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
@@ -40,6 +39,10 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
     )
     Text(
         text = "Hello  sanika1 12.11$name!",
+        modifier = modifier
+    )
+    Text(
+        text = "Hello Apurva 12:36$name!",
         modifier = modifier
     )
 }
