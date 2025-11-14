@@ -36,6 +36,10 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
         text = "Hello Apurva $name!",
         modifier = modifier
     )
+    Text(
+        text = "Hello  sanika1 12.11$name!",
+        modifier = modifier
+    )
 }
 
 @Preview(showBackground = true)
